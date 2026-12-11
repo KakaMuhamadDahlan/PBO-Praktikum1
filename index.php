@@ -1,7 +1,7 @@
 <?php
 
 //panggil file propertyconstant
-require('./PropertyConstant.php');
+require_once('./PropertyConstant.php');
 
 use Pbo\Marketplace\Produk;
 
